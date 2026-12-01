@@ -1,0 +1,6 @@
+{
+  "_comment": "USD per 1,000,000 tokens. PLACEHOLDER VALUES - check your provider's current pricing page and edit before trusting cost numbers.",
+  "default": {"input": 3.0, "output": 15.0},
+  "claude-sonnet-5-5": {"input": 3.0, "output": 15.0},
+  "mock": {"input": 0.0, "output": 0.0}
+}
